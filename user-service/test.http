@@ -1,0 +1,7 @@
+POST http://localhost:8081/users
+Content-Type: application/json
+
+{
+  "username": "johan",
+  "email": "johan@test.com"
+}
