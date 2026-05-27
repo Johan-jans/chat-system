@@ -37,3 +37,8 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### PowerPoint build artifacts ###
+.pptx_build*/
+.pptx_inspect/
+*.pptx
